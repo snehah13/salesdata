@@ -25,5 +25,10 @@ This dashboard presents January 2025 sales performance, highlighting total reven
 - Standardized product and salesperson names
 - Verified high-value transactions as valid
 
+## Author
+sneha H
+GitHub: snehah13
+
+
 ---
 *Last updated: 06-Aug-2025*
